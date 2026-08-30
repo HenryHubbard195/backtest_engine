@@ -73,7 +73,7 @@ pytest tests/
 
 This project was built iteratively in a Jupyter notebook before being organized into modules. Some early friction points (import path errors, duplicate function definitions across cells) came from working across the notebook and standalone `.py` files simultaneously.
 
-I used AI assistance (Claude) to help debug several of these issues along the way — notably `NameError` on `__file__` in notebook contexts, import path resolution, and a subtle bug where two differently-cased versions of the same synthetic data function silently overwrote one another and caused a `KeyError`. The core strategy logic, execution model, and analytics design are my own; AI was used as a debugging aid rather than to generate the trading logic itself.
+I used AI assistance (Claude) to help debug several of these issues along the way, import path resolution, and a subtle bug where two differently-cased versions of the same synthetic data function silently overwrote one another and caused a `KeyError`. The core strategy logic, execution model, and analytics design are my own; AI was used as a debugging aid rather than to generate the trading logic itself.
 
 ## Possible next steps
 
